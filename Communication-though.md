@@ -15,4 +15,4 @@ Aider les communautés existantes à améliorer leurs outils actuels, en échang
 Je pourrais écrire encore longtemps, mais préférerais vous l'expliquer de vive voix.
 
 Ah, avant de finir, parlons du coût. 
-Ça, c'est à votre bon cœur, je n'attends aucune rémunération pour les courageux·se m'aidant à monter cette expérience.
+Ça, c'est à votre bon cœur, je n'attends aucune rémunération pour les courageux·ses m'aidant à monter cette expérience.
