@@ -2,7 +2,7 @@
 ### Already existing platform
 Bonjour [name],
 
-J'ai étais invité il y a deux semaines, à un de vos évènements sur [place]. 
+J'ai été invité il y a deux semaines, à un de vos évènements sur [place]. 
 Je n'ai malheureusement pas pu y aller, mais ai adoré l'idée.
 
 Pour faire très cours, je me suis mis dans l'idée de créer un réseau social, mais, au lieu de pousser les utilisateurs à rester dans leur canapé, j'aimerais les faire sortir et explorer le monde avec des amis ou de nouvelles âmes, que ce soit pour aller grimper, jouer, boire un/des verres ...
